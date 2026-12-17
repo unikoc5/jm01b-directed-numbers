@@ -819,6 +819,50 @@
   },
   "guides": [
     {
+      "q": "q11",
+      "scene": "jm01b_guides:Q11",
+      "src": "media/guide-q11.mp4",
+      "poster": "media/guide-q11.jpg",
+      "stops": [
+        2.0,
+        4.7,
+        5.97
+      ]
+    },
+    {
+      "q": "q17",
+      "scene": "jm01b_guides:Q17",
+      "src": "media/guide-q17.mp4",
+      "poster": "media/guide-q17.jpg",
+      "stops": [
+        1.2,
+        3.1,
+        6.1
+      ]
+    },
+    {
+      "q": "q23",
+      "scene": "jm01b_guides:Q23",
+      "src": "media/guide-q23.mp4",
+      "poster": "media/guide-q23.jpg",
+      "stops": [
+        1.2,
+        3.1,
+        6.53
+      ]
+    },
+    {
+      "q": "q25",
+      "scene": "jm01b_guides:Q25",
+      "src": "media/guide-q25.mp4",
+      "poster": "media/guide-q25.jpg",
+      "stops": [
+        1.6,
+        3.1,
+        6.53
+      ]
+    },
+    {
       "q": "q29",
       "scene": "jm01b_guides:Q29",
       "src": "media/guide-q29.mp4",
@@ -827,6 +871,40 @@
         1.6,
         3.9,
         5.3
+      ]
+    },
+    {
+      "q": "q30",
+      "scene": "jm01b_guides:Q30",
+      "src": "media/guide-q30.mp4",
+      "poster": "media/guide-q30.jpg",
+      "stops": [
+        0.8,
+        2.53,
+        4.27,
+        6.37
+      ]
+    },
+    {
+      "q": "q38",
+      "scene": "jm01b_guides:Q38",
+      "src": "media/guide-q38.mp4",
+      "poster": "media/guide-q38.jpg",
+      "stops": [
+        1.6,
+        3.4,
+        6.47
+      ]
+    },
+    {
+      "q": "q44",
+      "scene": "jm01b_guides:Q44",
+      "src": "media/guide-q44.mp4",
+      "poster": "media/guide-q44.jpg",
+      "stops": [
+        1.9,
+        3.7,
+        5.77
       ]
     },
     {
@@ -847,9 +925,11 @@
       "poster": "media/guide-q49.jpg",
       "stops": [
         1.2,
-        2.9,
-        4.6,
-        6.67
+        3.4,
+        4.8,
+        7.07,
+        9.27,
+        11.33
       ]
     }
   ]

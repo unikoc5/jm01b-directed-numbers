@@ -1126,8 +1126,10 @@ function q49(root) {
 }
 
 /* ================================================================ registry */
+// Only genuinely interactive manipulatives (sign flipper, dartboard, 5x5 grid slider, playable temp graph).
+// Step-by-step algebraic pipelines (q11, q17, q23, q25, q30, q38, q44, q49) are rendered as white-background Manim guides.
 const WIDGETS = {
-  q9, q11, q17, q23, q25, q28, q29, q30, q38, q44, q46, q49,
+  q9, q28, q29, q46,
 };
 
 export function hasGraphic(id) {
@@ -1140,10 +1142,6 @@ export function mountGraphic(id, root, part) {
   if (part && id === "q46") {
     const idx = { a: 0, b: 1 }[part];
     if (idx != null) return tabbed(root, ["(a) Wan Chai Temp Graph", "(b) Difference × Sum"], [q46a, q46b], idx);
-  }
-  if (part && id === "q49") {
-    const idx = { a: 0, b: 1 }[part];
-    if (idx != null) return tabbed(root, ["(a) 11/15", "(b) 27/35"], [q49a, q49b], idx);
   }
   return fn(root);
 }
