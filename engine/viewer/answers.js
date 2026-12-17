@@ -907,7 +907,8 @@ function fit(page, q, qa) {
     const gaps = Math.max(0, lines.length - 1);
     const room = H - used;
     if (lines.length > 1 && !wide && room >= 0) {
-      box.style.rowGap = `${Math.min(20, room / gaps)}px`;
+      const fractions = lines.some((ln) => ln.querySelector(".mfrac"));
+      box.style.rowGap = `${Math.min(fractions ? 32 : 20, room / gaps)}px`;
       placeCtl(qa, [box], q);
       return;
     }

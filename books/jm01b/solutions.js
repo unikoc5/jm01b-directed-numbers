@@ -10,7 +10,9 @@ export const SOLUTIONS = [
     id: "q1",
     boxes: [
       { steps: [
-        t("$(+2)\\times(+4) = (+)(2\\times 4) = \\underline{8}$"),
+        t("$(+2)\\times(+4)$"),
+        t("$= (+)(2\\times 4)$"),
+        t("$= \\underline{8}$"),
       ] },
     ],
   },
@@ -18,7 +20,9 @@ export const SOLUTIONS = [
     id: "q2",
     boxes: [
       { steps: [
-        t("$(-4)\\times(+5) = (-)(4\\times 5) = \\underline{-20}$"),
+        t("$(-4)\\times(+5)$"),
+        t("$= (-)(4\\times 5)$"),
+        t("$= \\underline{-20}$"),
       ] },
     ],
   },
@@ -26,7 +30,9 @@ export const SOLUTIONS = [
     id: "q3",
     boxes: [
       { steps: [
-        t("$(-18)\\times(+7) = (-)(18\\times 7) = \\underline{-126}$"),
+        t("$(-18)\\times(+7)$"),
+        t("$= (-)(18\\times 7)$"),
+        t("$= \\underline{-126}$"),
       ] },
     ],
   },
@@ -34,7 +40,9 @@ export const SOLUTIONS = [
     id: "q4",
     boxes: [
       { steps: [
-        t("$(-3)\\times(-3) = (+)(3\\times 3) = \\underline{9}$"),
+        t("$(-3)\\times(-3)$"),
+        t("$= (+)(3\\times 3)$"),
+        t("$= \\underline{9}$"),
       ] },
     ],
   },
@@ -42,7 +50,9 @@ export const SOLUTIONS = [
     id: "q5",
     boxes: [
       { steps: [
-        t("$(-16)\\div(+4) = (-)(16\\div 4) = \\underline{-4}$"),
+        t("$(-16)\\div(+4)$"),
+        t("$= (-)(16\\div 4)$"),
+        t("$= \\underline{-4}$"),
       ] },
     ],
   },
@@ -50,7 +60,9 @@ export const SOLUTIONS = [
     id: "q6",
     boxes: [
       { steps: [
-        t("$(+126)\\div(-6) = (-)(126\\div 6) = \\underline{-21}$"),
+        t("$(+126)\\div(-6)$"),
+        t("$= (-)(126\\div 6)$"),
+        t("$= \\underline{-21}$"),
       ] },
     ],
   },
@@ -58,7 +70,9 @@ export const SOLUTIONS = [
     id: "q7",
     boxes: [
       { steps: [
-        t("$504 \\div (-14) = (-)(504\\div 14) = \\underline{-36}$"),
+        t("$504 \\div (-14)$"),
+        t("$= (-)(504\\div 14)$"),
+        t("$= \\underline{-36}$"),
       ] },
     ],
   },
@@ -66,7 +80,9 @@ export const SOLUTIONS = [
     id: "q8",
     boxes: [
       { steps: [
-        t("$(-924)\\div(-11) = (+)(924\\div 11) = \\underline{84}$"),
+        t("$(-924)\\div(-11)$"),
+        t("$= (+)(924\\div 11)$"),
+        t("$= \\underline{84}$"),
       ] },
     ],
   },
@@ -74,7 +90,9 @@ export const SOLUTIONS = [
     id: "q10",
     boxes: [
       { steps: [
-        t("$32 \\div (-2) \\div 8 = (-)(32\\div 2\\div 8) = \\underline{-2}$"),
+        t("$32 \\div (-2) \\div 8$"),
+        t("$= (-)(32\\div 2\\div 8)$"),
+        t("$= \\underline{-2}$"),
       ] },
     ],
   },
@@ -82,7 +100,9 @@ export const SOLUTIONS = [
     id: "q9",
     boxes: [
       { steps: [
-        t("$(-12)\\times(-4)\\times 2 = (+)(12\\times 4\\times 2) = \\underline{96}$"),
+        t("$(-12)\\times(-4)\\times 2$"),
+        t("$= (+)(12\\times 4\\times 2)$"),
+        t("$= \\underline{96}$"),
       ] },
     ],
   },
@@ -90,7 +110,9 @@ export const SOLUTIONS = [
     id: "q11",
     boxes: [
       { steps: [
-        t("$(-96)\\div(-4)\\div(-8) = (-)(96\\div 4\\div 8) = \\underline{-3}$"),
+        t("$(-96)\\div(-4)\\div(-8)$"),
+        t("$= (-)(96\\div 4\\div 8)$"),
+        t("$= \\underline{-3}$"),
       ] },
     ],
   },
@@ -98,7 +120,9 @@ export const SOLUTIONS = [
     id: "q12",
     boxes: [
       { steps: [
-        t("$546 \\div 7 \\div (-3) = (-)(546\\div 7\\div 3) = \\underline{-26}$"),
+        t("$546 \\div 7 \\div (-3)$"),
+        t("$= (-)(546\\div 7\\div 3)$"),
+        t("$= \\underline{-26}$"),
       ] },
     ],
   },
@@ -107,7 +131,8 @@ export const SOLUTIONS = [
     boxes: [
       { steps: [
         t("$= (-)\\left(\\frac{19}{8}\\times\\frac{20}{6}\\right)$"),
-        t("$= -\\frac{95}{12} = \\underline{-7\\frac{11}{12}}$"),
+        t("$= -\\frac{95}{12}$"),
+        t("$= \\underline{-7\\frac{11}{12}}$"),
       ] },
     ],
   },
@@ -126,7 +151,8 @@ export const SOLUTIONS = [
       { steps: [
         t("$= (-)\\left(\\frac{20}{3}\\div\\frac{56}{27}\\right)$"),
         t("$= (-)\\left(\\frac{20}{3}\\times\\frac{27}{56}\\right)$"),
-        t("$= -\\frac{45}{14} = \\underline{-3\\frac{3}{14}}$"),
+        t("$= -\\frac{45}{14}$"),
+        t("$= \\underline{-3\\frac{3}{14}}$"),
       ] },
     ],
   },
@@ -156,7 +182,8 @@ export const SOLUTIONS = [
       { steps: [
         t("$= (-)\\left[\\frac{9}{2}\\div\\left(\\frac{1}{4}\\times\\frac{29}{10}\\right)\\right]$"),
         t("$= (-)\\left(\\frac{9}{2}\\times\\frac{40}{29}\\right)$"),
-        t("$= -\\frac{180}{29} = \\underline{-6\\frac{6}{29}}$"),
+        t("$= -\\frac{180}{29}$"),
+        t("$= \\underline{-6\\frac{6}{29}}$"),
       ] },
     ],
   },
@@ -164,7 +191,8 @@ export const SOLUTIONS = [
     id: "q19",
     boxes: [
       { steps: [
-        t("$= (-)(18.4 \\div 2.3 \\times 2.5) = \\underline{-20}$"),
+        t("$= (-)(18.4 \\div 2.3 \\times 2.5)$"),
+        t("$= \\underline{-20}$"),
       ] },
     ],
   },
@@ -172,7 +200,8 @@ export const SOLUTIONS = [
     id: "q20",
     boxes: [
       { steps: [
-        t("$= (+)(0.8 \\times 33.3 \\div 2.4) = \\underline{11.1}$"),
+        t("$= (+)(0.8 \\times 33.3 \\div 2.4)$"),
+        t("$= \\underline{11.1}$"),
       ] },
     ],
   },
@@ -181,7 +210,8 @@ export const SOLUTIONS = [
     boxes: [
       { steps: [
         t("$= (-)\\left(\\frac{33}{10}\\div\\frac{3}{8}\\right)$"),
-        t("$= (-)\\left(\\frac{33}{10}\\times\\frac{8}{3}\\right) = -\\frac{44}{5}$"),
+        t("$= (-)\\left(\\frac{33}{10}\\times\\frac{8}{3}\\right)$"),
+        t("$= -\\frac{44}{5}$"),
         t("$= \\underline{-8\\frac{4}{5}}$"),
       ] },
     ],
@@ -190,7 +220,8 @@ export const SOLUTIONS = [
     id: "q21",
     boxes: [
       { steps: [
-        t("$= (-)\\left(\\frac{1}{3}\\times\\frac{39}{10}\\right) = -\\frac{13}{10}$"),
+        t("$= (-)\\left(\\frac{1}{3}\\times\\frac{39}{10}\\right)$"),
+        t("$= -\\frac{13}{10}$"),
         t("$= \\underline{-1\\frac{3}{10}}$"),
       ] },
     ],
@@ -221,7 +252,8 @@ export const SOLUTIONS = [
       { steps: [
         t("$= (-)\\left(6\\frac{7}{9} \\div 1.35 \\times 1\\frac{1}{8}\\right)$"),
         t("$= (-)\\left(\\frac{61}{9}\\times\\frac{20}{27}\\times\\frac{9}{8}\\right)$"),
-        t("$= -\\frac{305}{54} = \\underline{-5\\frac{35}{54}}$"),
+        t("$= -\\frac{305}{54}$"),
+        t("$= \\underline{-5\\frac{35}{54}}$"),
       ] },
     ],
   },
@@ -231,7 +263,8 @@ export const SOLUTIONS = [
       { steps: [
         t("$= (-)\\left(3.3 \\div 1\\frac{3}{8} \\times 1.4\\right)$"),
         t("$= (-)\\left(\\frac{33}{10}\\times\\frac{8}{11}\\times\\frac{7}{5}\\right)$"),
-        t("$= -\\frac{84}{25} = \\underline{-3\\frac{9}{25}}$"),
+        t("$= -\\frac{84}{25}$"),
+        t("$= \\underline{-3\\frac{9}{25}}$"),
       ] },
     ],
   },
@@ -240,7 +273,8 @@ export const SOLUTIONS = [
     boxes: [
       { steps: [
         t("$(+4)\\times 22 + (-1.5)\\times 45$"),
-        t("$= 88 + (-67.5) = 20.5$"),
+        t("$= 88 + (-67.5)$"),
+        t("$= 20.5$"),
         t("He earned $\\underline{\\$20.5}$."),
       ] },
     ],
@@ -248,13 +282,17 @@ export const SOLUTIONS = [
   {
     id: "q28",
     boxes: [
-      { left: 40, w: 246, steps: [
-          t("(a) Alfred $= (+5)\\times 6 + (+2)\\times 2 + (-1)\\times 2$"),
-          t("$= 30 + 4 - 2 = \\underline{32}$"),
+      { left: 40, w: 230, steps: [
+          t("(a) Alfred"),
+          t("$= (+5)\\times 6 + (+2)\\times 2 + (-1)\\times 2$"),
+          t("$= 30 + 4 - 2$"),
+          t("$= \\underline{32}$"),
         ] },
-      { left: 292, w: 286, steps: [
-          t("(b) Becky $= (+5)\\times 4 + (+2)\\times 5 + (-1)\\times 1$"),
-          t("$= 20 + 10 - 1 = 29$"),
+      { left: 300, w: 230, steps: [
+          t("(b) Becky"),
+          t("$= (+5)\\times 4 + (+2)\\times 5 + (-1)\\times 1$"),
+          t("$= 20 + 10 - 1$"),
+          t("$= 29$"),
           t("$32 > 29$, so Alfred gets a higher total."),
         ] },
     ],
@@ -263,11 +301,16 @@ export const SOLUTIONS = [
     id: "q29",
     boxes: [
       { left: 41, w: 242, steps: [
-          t("(a) Blank or wrong $= 25 - 18 = 7$"),
-          t("Marks $= 3\\times 18 + (-2)\\times 7 = 54 - 14 = \\underline{40}$"),
+          t("(a) Blank or wrong $= 25 - 18$"),
+          t("$= 7$"),
+          t("Marks $= 3\\times 18 + (-2)\\times 7$"),
+          t("$= 54 - 14$"),
+          t("$= \\underline{40}$"),
         ] },
       { left: 288, w: 290, steps: [
-          t("(b) One more correct: $3\\times 19 + (-2)\\times 6 = 57 - 12 = 45$"),
+          t("(b) One more correct: $3\\times 19 + (-2)\\times 6$"),
+          t("$= 57 - 12$"),
+          t("$= 45$"),
           t("Joan's claim is agreed."),
         ] },
     ],
@@ -296,7 +339,8 @@ export const SOLUTIONS = [
     id: "q33",
     boxes: [
       { steps: [
-        t("$= (+)(121 \\div 11) + (-)(7.5 \\div 5)$"),
+        t("$= (+)(121 \\div 11)$"),
+        t("$+ (-)(7.5 \\div 5)$"),
         t("$= 11 - 1.5$"),
         t("$= \\underline{9.5}$"),
       ] },
@@ -316,8 +360,10 @@ export const SOLUTIONS = [
     id: "q35",
     boxes: [
       { steps: [
-        t("Numerator $= -24 + (-16) - (-8) = -32$"),
-        t("Denominator $= (-2)(+4) - (-16) = 8$"),
+        t("Numerator $= -24 + (-16) - (-8)$"),
+        t("$= -32$"),
+        t("Denominator $= (-2)(+4) - (-16)$"),
+        t("$= 8$"),
         t("$= \\frac{-32}{8} = \\underline{-4}$"),
       ] },
     ],
@@ -326,7 +372,8 @@ export const SOLUTIONS = [
     id: "q34",
     boxes: [
       { steps: [
-        t("$= \\frac{75 - (-5)}{(-18) - (+2)} = \\frac{80}{-20}$"),
+        t("$= \\frac{75 - (-5)}{(-18) - (+2)}$"),
+        t("$= \\frac{80}{-20}$"),
         t("$= \\underline{-4}$"),
       ] },
     ],
@@ -367,7 +414,8 @@ export const SOLUTIONS = [
       { steps: [
         t("$= \\left(2\\frac{1}{6} + \\left(-2\\frac{1}{4}\\right)\\right) \\div \\left(-\\frac{1}{3}\\right)$"),
         t("$= \\left(\\frac{13}{6} - \\frac{9}{4}\\right) \\div \\left(-\\frac{1}{3}\\right)$"),
-        t("$= \\left(-\\frac{1}{12}\\right) \\div \\left(-\\frac{1}{3}\\right) = \\underline{\\frac{1}{4}}$"),
+        t("$= \\left(-\\frac{1}{12}\\right) \\div \\left(-\\frac{1}{3}\\right)$"),
+        t("$= \\underline{\\frac{1}{4}}$"),
       ] },
     ],
   },
@@ -396,7 +444,8 @@ export const SOLUTIONS = [
     boxes: [
       { steps: [
         t("$= \\frac{(+)(2\\times 4) + (-)(3\\times 9) - (-5)}{(-2)(-2)(-1)}$"),
-        t("$= \\frac{8 - 27 + 5}{-4} = \\underline{\\frac{7}{2}}$"),
+        t("$= \\frac{8 - 27 + 5}{-4}$"),
+        t("$= \\underline{\\frac{7}{2}}$"),
       ] },
     ],
   },
@@ -405,7 +454,8 @@ export const SOLUTIONS = [
     boxes: [
       { steps: [
         t("$= \\frac{(+)(2\\times 3) + (+)(3\\times 5) - (-)(3\\times 2)}{-8 - 29 + 10}$"),
-        t("$= \\frac{6 + 15 + 6}{-27} = \\underline{-1}$"),
+        t("$= \\frac{6 + 15 + 6}{-27}$"),
+        t("$= \\underline{-1}$"),
       ] },
     ],
   },
@@ -415,7 +465,8 @@ export const SOLUTIONS = [
       { steps: [
         t("$3\\frac{1}{6} - 2\\frac{1}{3} \\div \\left(-1\\frac{2}{5}\\right)$"),
         t("$= \\frac{19}{6} - \\left(-\\frac{5}{3}\\right)$"),
-        t("$= \\frac{19}{6} + \\frac{10}{6} = \\underline{\\frac{29}{6}}$"),
+        t("$= \\frac{19}{6} + \\frac{10}{6}$"),
+        t("$= \\underline{\\frac{29}{6}}$"),
       ] },
     ],
   },
@@ -425,7 +476,8 @@ export const SOLUTIONS = [
       { steps: [
         t("$8\\frac{1}{3} + 6\\frac{1}{4} - 4\\frac{1}{6} \\div 2\\frac{1}{12}$"),
         t("$= 8\\frac{4}{12} + 6\\frac{3}{12} - 2$"),
-        t("$= 14\\frac{7}{12} - 2 = \\underline{12\\frac{7}{12}}$"),
+        t("$= 14\\frac{7}{12} - 2$"),
+        t("$= \\underline{12\\frac{7}{12}}$"),
       ] },
     ],
   },
@@ -440,7 +492,8 @@ export const SOLUTIONS = [
         pin(68, 276, 315, 298, "$27 + 1 + 3 + 2 + 0 - 1 - 2 - 3 - 3 = 24^\\circ\\text{C}$"),
         pin(68, 300, 230, 330, "(ii) Highest $\\underline{33^\\circ\\text{C}}$, lowest $\\underline{19^\\circ\\text{C}}$."),
         pin(68, 388, 246, 420, "(b) $\\left[\\frac{5}{12} - \\left(-\\frac{1}{3}\\right)\\right] \\times \\left(-\\frac{1}{2} + \\frac{1}{4}\\right)$"),
-        pin(68, 424, 196, 468, "$= \\frac{3}{4} \\times \\left(-\\frac{1}{4}\\right) = \\underline{-\\frac{3}{16}}$"),
+        pin(68, 422, 230, 450, "$= \\frac{3}{4} \\times \\left(-\\frac{1}{4}\\right)$"),
+        pin(68, 454, 168, 482, "$= \\underline{-\\frac{3}{16}}$"),
       ],
     }],
   },
@@ -462,12 +515,15 @@ export const SOLUTIONS = [
     boxes: [
       { left: 40, w: 210, steps: [
           t("(a) $\\frac{(-2-7)+(3-10)}{2-(-2)^2}$"),
-          t("$= \\frac{-9 + (-7)}{2 - 4} = \\frac{-16}{-2} = \\underline{8}$"),
+          t("$= \\frac{-9 + (-7)}{2 - 4}$"),
+          t("$= \\frac{-16}{-2}$"),
+          t("$= \\underline{8}$"),
         ] },
       { left: 248, w: 330, steps: [
           t("(b) $[(-2)^3 - (-6)(+3)] \\div [(-3)^2 + (+2)(-5) - 1]$"),
           t("$= [-8 - (-18)] \\div [9 - 10 - 1]$"),
-          t("$= 10 \\div (-2) = \\underline{-5}$"),
+          t("$= 10 \\div (-2)$"),
+          t("$= \\underline{-5}$"),
         ] },
     ],
   },
@@ -476,9 +532,11 @@ export const SOLUTIONS = [
     boxes: [
       { steps: [
         t("(a) $\\left(-\\frac{1}{21}\\right) \\div \\left(-\\frac{5}{28}\\right) - \\left[2 \\div \\left(-\\frac{30}{7}\\right)\\right]$"),
-        t("$= \\frac{4}{15} - \\left(-\\frac{7}{15}\\right) = \\underline{\\frac{11}{15}}$"),
+        t("$= \\frac{4}{15} - \\left(-\\frac{7}{15}\\right)$"),
+        t("$= \\underline{\\frac{11}{15}}$"),
         t("(b) $(-1)\\left[\\left(-\\frac{5}{14}\\right)\\div\\left(-\\frac{25}{6}\\right) + \\left(-\\frac{6}{7}\\right)\\right]$"),
-        t("$= (-1)\\left(\\frac{3}{35} - \\frac{6}{7}\\right) = \\underline{\\frac{27}{35}}$"),
+        t("$= (-1)\\left(\\frac{3}{35} - \\frac{6}{7}\\right)$"),
+        t("$= \\underline{\\frac{27}{35}}$"),
       ] },
     ],
   }
@@ -542,5 +600,7 @@ for (const s of SOLUTIONS) {
   s.ctlRows = 4;
   if (spec[2] && spec[2] < 1) s.ctlScale = spec[2];
   if (!s.boxes[0].bare) s.pack = true;
-  if (s.id === "q14" || s.id === "q13" || s.id === "q16" || s.id === "q15" || s.id === "q17" || s.id === "q18" || s.id === "q22" || s.id === "q21" || s.id === "q23" || s.id === "q24" || s.id === "q26" || s.id === "q25" || s.id === "q31" || s.id === "q30" || s.id === "q33" || s.id === "q32" || s.id === "q35" || s.id === "q34" || s.id === "q36" || s.id === "q37" || s.id === "q39" || s.id === "q38" || s.id === "q41" || s.id === "q40" || s.id === "q43" || s.id === "q42" || s.id === "q45" || s.id === "q44") s.spread = true;
+  if (s.id === "q1" || s.id === "q2" || s.id === "q3" || s.id === "q4" || s.id === "q7" || s.id === "q8" || s.id === "q10" || s.id === "q9" || s.id === "q11" || s.id === "q12" || s.id === "q14" || s.id === "q13" || s.id === "q16" || s.id === "q15" || s.id === "q17" || s.id === "q18" || s.id === "q19" || s.id === "q20" || s.id === "q22" || s.id === "q21" || s.id === "q23" || s.id === "q24" || s.id === "q26" || s.id === "q25" || s.id === "q31" || s.id === "q30" || s.id === "q33" || s.id === "q32" || s.id === "q35" || s.id === "q34" || s.id === "q36" || s.id === "q37" || s.id === "q39" || s.id === "q38" || s.id === "q41" || s.id === "q40" || s.id === "q43" || s.id === "q42" || s.id === "q45" || s.id === "q44") s.spread = true;
+  if (s.id === "q42" || s.id === "q43") s.scale = 1.25;
+  if (s.id === "q49") s.spread = true;
 }
