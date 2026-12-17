@@ -904,7 +904,7 @@ function q46a(root) {
 
     // Current temperature callout badge
     const ct = TEMPS[hr];
-    const dStr = hr === 0 ? "Start" : `${DELTAS[hr] >= 0 ? "+" : ""}${DELTAS[hr]}°C`;
+    const dStr = hr === 0 ? "Start" : `${DELTAS[hr] > 0 ? "+" : ""}${DELTAS[hr]}°C`;
     txt(svg, Math.min(358, Math.max(82, X(hr))), Y(ct) - 16, `${ct}°C (${dStr})`, {
       fill: C.ink, "font-weight": 700, "font-size": 12.5,
       "paint-order": "stroke", stroke: C.paper, "stroke-width": 4,
